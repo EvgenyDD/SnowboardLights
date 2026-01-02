@@ -1,7 +1,7 @@
-*/History/*
 */Project Logs*
 */Project Outputs*
 */__Previews/*
+*/History/
 */Debug/
 *.Debug
 *.Release
@@ -25,6 +25,17 @@ ui/Makefile
 *.log
 logs
 *.ini
-soft/build/*
 build/*
 *.htm
+*.mxproject
+soft/.gdbinit
+*.gpx
+*.csv
+*.exe
+
+.vscode/*
+node_modules/
+package-lock.json
+*PrjPcbStructure
+.gdbinit
+fw/build/*
